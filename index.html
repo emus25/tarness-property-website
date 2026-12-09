@@ -139,7 +139,7 @@
   footer a:hover{color:var(--gold-light)}
   footer ul{list-style:none}
   footer li{padding:4px 0}
-  .legal{border-top:1px solid rgba(212,185,122,.18);padding-top:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:.8rem;color:#a8909c}
+  .legal{border-top:1px solid rgba(212,185,122,.18);padding-top:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 24px;font-size:.8rem;color:#a8909c}
 
   /* Responsive */
   @media (max-width:960px){
@@ -387,10 +387,9 @@
           <h3 class="gold-text">Send an Enquiry</h3>
           <p>Tell us what you're looking for and we'll be in touch.</p>
           <!-- ===== EXPOSUREBOOST ENQUIRY FORM =====
-               Paste the ExposureBoost form embed code (iframe or script) INSIDE the div below,
-               replacing nothing else. The dashed placeholder disappears automatically once
-               the div has content. -->
-          <div id="exposureboost-form"></div>
+               Form: "Tarness Property Website Enquiry" in the Tarness ExposureBoost account. -->
+          <div id="exposureboost-form"><div class="nt-inline-widget" data-url="https://app.exposureboost.co.uk/form/926138a6-7572-4926-a500-69875613bacf"></div></div>
+          <script src="https://app.exposureboost.co.uk/embed.js" async></script>
           <!-- ===== END EXPOSUREBOOST FORM ===== -->
         </div>
       </div>
@@ -428,8 +427,8 @@
     </div>
     <div class="legal">
       <span>&copy; <span id="yr">2026</span> Tarness Property Ltd. All rights reserved.</span>
-      <!-- TODO before going live — fill in and uncomment:
-      <span>Registered in England &amp; Wales · Company No. XXXXXXXX · Registered office: ADDRESS</span>
+      <span>Registered in England &amp; Wales · Company No. 17550324 · Registered office: CBS House, Legion Court, Ewhurst Road, Cranleigh, GU6 7HX</span>
+      <!-- Add when available:
       <span>Member of [The Property Ombudsman / Property Redress Scheme], membership no. XXXXX · ICO registration no. XXXXXXXX</span>
       -->
     </div>
