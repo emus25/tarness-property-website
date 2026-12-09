@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tarness Property Ltd | Below Market Value Property Sourcing</title>
+<meta name="description" content="Tarness Property Ltd sources below market value (BMV) property for investors across the UK. Fully vetted deals, transparent figures and support from offer to completion.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 100'%3E%3Crect width='120' height='100' rx='14' fill='%23631341'/%3E%3Cg fill='none' stroke='%23E3C98A' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 18H70M40 18V82M40 18L72 82V18M72 18H84a16 16 0 0 1 0 32H72'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --plum:#631341;
+    --plum-dark:#4a0e31;
+    --plum-deep:#330922;
+    --gold:#D4B97A;
+    --gold-light:#EEDBA8;
+    --gold-dark:#A8884A;
+    --cream:#FBF7F1;
+    --ink:#2b1a23;
+    --muted:#6e5a64;
+    --metal: linear-gradient(135deg,#A8884A 0%,#E9D39C 28%,#F8EBC6 45%,#CDAE6A 62%,#EEDBA8 80%,#B8975A 100%);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65;font-weight:400;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+  .serif{font-family:'Cormorant Garamond',Georgia,serif}
+  .gold-text{background:var(--metal);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+  /* Header */
+  header{position:sticky;top:0;z-index:50;background:rgba(74,14,49,.96);backdrop-filter:blur(8px);border-bottom:1px solid rgba(212,185,122,.25)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+  .brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+  .brand svg{width:58px;height:48px}
+  .brand-name{font-family:'Cormorant Garamond',serif;font-size:1.35rem;font-weight:600;letter-spacing:.06em;line-height:1.1}
+  .brand-name small{display:block;font-family:'Inter',sans-serif;font-size:.62rem;letter-spacing:.28em;font-weight:500;color:var(--gold);text-transform:uppercase;margin-top:2px}
+  .nav-links{display:flex;gap:30px;align-items:center}
+  .nav-links a{color:#f1e6ea;text-decoration:none;font-size:.88rem;letter-spacing:.04em;transition:color .2s}
+  .nav-links a:hover{color:var(--gold-light)}
+  .btn{display:inline-block;padding:13px 28px;border-radius:2px;font-weight:600;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;transition:transform .2s,box-shadow .2s,background .2s}
+  .btn-gold{background:var(--metal);color:var(--plum-deep);box-shadow:0 6px 20px rgba(0,0,0,.18)}
+  .btn-gold:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(0,0,0,.25)}
+  .btn-outline{border:1px solid var(--gold);color:var(--gold-light)}
+  .btn-outline:hover{background:rgba(212,185,122,.12)}
+  .nav .btn{padding:10px 20px;font-size:.75rem}
+  .nav-links a.btn-gold,.nav-links a.btn-gold:hover{color:var(--plum-deep)}
+
+  /* Hero */
+  .hero{background:radial-gradient(ellipse at 75% 20%,#7d1d54 0%,var(--plum) 40%,var(--plum-deep) 100%);color:#fff;padding:110px 0 120px;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 120px,rgba(212,185,122,.035) 120px 121px);pointer-events:none}
+  .hero-grid{display:grid;grid-template-columns:1.25fr .9fr;gap:60px;align-items:center;position:relative;z-index:1}
+  .eyebrow{font-size:.75rem;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:22px;display:flex;align-items:center;gap:14px}
+  .eyebrow::before{content:"";width:40px;height:1px;background:var(--gold)}
+  .hero h1{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(2.6rem,5.4vw,4.4rem);line-height:1.05;margin-bottom:26px}
+  .hero p.lead{font-size:1.1rem;color:#ecdde4;max-width:560px;margin-bottom:38px;font-weight:300}
+  .hero-ctas{display:flex;gap:16px;flex-wrap:wrap}
+  .hero-logo{display:flex;justify-content:center}
+  .hero-logo svg{width:100%;max-width:340px;filter:drop-shadow(0 18px 40px rgba(0,0,0,.35))}
+
+  /* Strip */
+  .strip{background:var(--plum-deep);color:#e9dbe2;border-top:1px solid rgba(212,185,122,.2);border-bottom:1px solid rgba(212,185,122,.2)}
+  .strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);text-align:center}
+  .strip div.item{padding:26px 12px;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase}
+  .strip div.item + div.item{border-left:1px solid rgba(212,185,122,.18)}
+  .strip strong{display:block;font-family:'Cormorant Garamond',serif;font-size:1.35rem;text-transform:none;letter-spacing:.01em;font-weight:600;margin-bottom:2px}
+
+  /* Sections */
+  section{padding:100px 0}
+  .section-head{text-align:center;max-width:720px;margin:0 auto 60px}
+  .section-head .eyebrow{justify-content:center;color:var(--plum)}
+  .section-head .eyebrow::before,.section-head .eyebrow::after{content:"";width:40px;height:1px;background:var(--gold-dark)}
+  h2{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(2rem,3.8vw,2.9rem);line-height:1.15;color:var(--plum);margin-bottom:18px}
+  .section-head p{color:var(--muted);font-size:1.05rem}
+
+  /* About */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+  .about-grid p{color:var(--muted);margin-bottom:18px;font-size:1.02rem}
+  .about-card{background:var(--plum);color:#fff;padding:48px 44px;position:relative;border-radius:2px}
+  .about-card::before{content:"";position:absolute;inset:14px;border:1px solid rgba(212,185,122,.45);pointer-events:none}
+  .about-card h3{font-family:'Cormorant Garamond',serif;font-size:1.7rem;font-weight:600;margin-bottom:18px}
+  .about-card ul{list-style:none}
+  .about-card li{padding:12px 0 12px 30px;position:relative;border-bottom:1px solid rgba(255,255,255,.1);font-size:.96rem;color:#f0e4ea}
+  .about-card li:last-child{border-bottom:none}
+  .about-card li::before{content:"";position:absolute;left:0;top:19px;width:14px;height:8px;border-left:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(-45deg)}
+
+  /* Services */
+  .services{background:#fff}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  .card{background:var(--cream);padding:40px 34px;border-top:3px solid var(--gold);transition:transform .25s,box-shadow .25s}
+  .card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(99,19,65,.1)}
+  .icon{width:54px;height:54px;border-radius:50%;background:var(--plum);display:flex;align-items:center;justify-content:center;margin-bottom:24px}
+  .icon svg{width:26px;height:26px;stroke:var(--gold-light);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+  .card h3{font-family:'Cormorant Garamond',serif;font-size:1.5rem;color:var(--plum);font-weight:600;margin-bottom:12px}
+  .card p{color:var(--muted);font-size:.95rem}
+
+  /* Process */
+  .process{background:linear-gradient(180deg,var(--plum-dark),var(--plum-deep));color:#fff}
+  .process h2{color:#fff}
+  .process .section-head p{color:#dccbd3}
+  .process .section-head .eyebrow{color:var(--gold)}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;counter-reset:step}
+  .step{padding:34px 26px;border:1px solid rgba(212,185,122,.28);position:relative;background:rgba(255,255,255,.02)}
+  .step .num{font-family:'Cormorant Garamond',serif;font-size:3rem;font-weight:700;line-height:1;margin-bottom:14px}
+  .step h3{font-size:1.02rem;font-weight:600;letter-spacing:.03em;margin-bottom:10px;color:var(--gold-light)}
+  .step p{font-size:.92rem;color:#dccbd3}
+
+  /* Who */
+  .who-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .who{background:#fff;padding:30px 24px;text-align:center;border:1px solid #eadfe3}
+  .who h3{font-family:'Cormorant Garamond',serif;font-size:1.35rem;color:var(--plum);margin-bottom:8px;font-weight:600}
+  .who p{font-size:.9rem;color:var(--muted)}
+
+  /* Contact */
+  .contact{background:#fff}
+  .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:start}
+  .person{background:var(--cream);border-left:3px solid var(--gold);padding:28px 30px;margin-bottom:22px}
+  .person h3{font-family:'Cormorant Garamond',serif;font-size:1.55rem;color:var(--plum);font-weight:600;margin-bottom:12px}
+  .person a{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);font-size:.95rem;padding:5px 0;word-break:break-word}
+  .person a:hover{color:var(--plum)}
+  .person svg{width:18px;height:18px;flex-shrink:0;stroke:var(--plum);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  .form-shell{background:var(--plum);padding:42px 38px;color:#fff;position:relative}
+  .form-shell::before{content:"";position:absolute;inset:12px;border:1px solid rgba(212,185,122,.35);pointer-events:none}
+  .form-shell h3{font-family:'Cormorant Garamond',serif;font-size:1.9rem;font-weight:600;margin-bottom:8px;position:relative}
+  .form-shell > p{color:#e4d3db;font-size:.95rem;margin-bottom:24px;position:relative}
+  /* ExposureBoost form container */
+  #exposureboost-form{position:relative;z-index:1;background:var(--plum);border-radius:2px;min-height:440px;color:#fff}
+  #exposureboost-form:empty{display:flex;align-items:center;justify-content:center;border:2px dashed var(--gold);background:rgba(255,255,255,.06);color:var(--gold-light);font-size:.85rem;letter-spacing:.1em;text-transform:uppercase}
+  #exposureboost-form:empty::after{content:"Enquiry form loading…"}
+  #exposureboost-form iframe{width:100%;min-height:520px;border:0;display:block;background:var(--plum)}
+
+  /* Footer */
+  footer{background:var(--plum-deep);color:#cdb9c3;padding:60px 0 30px;font-size:.88rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;margin-bottom:40px}
+  footer h4{font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--gold-light);margin-bottom:14px;font-weight:600}
+  footer a{text-decoration:none}
+  footer a:hover{color:var(--gold-light)}
+  footer ul{list-style:none}
+  footer li{padding:4px 0}
+  .legal{border-top:1px solid rgba(212,185,122,.18);padding-top:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:.8rem;color:#a8909c}
+
+  /* Responsive */
+  @media (max-width:960px){
+    .hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
+    .hero-logo{order:-1}
+    .hero-logo svg{max-width:220px}
+    .cards{grid-template-columns:1fr 1fr}
+    .steps,.who-grid{grid-template-columns:1fr 1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .nav-links a:not(.btn){display:none}
+  }
+  @media (max-width:640px){
+    section{padding:70px 0}
+    .hero{padding:70px 0 80px}
+    .cards,.steps,.who-grid,.foot-grid{grid-template-columns:1fr}
+    .strip .wrap{grid-template-columns:1fr 1fr}
+    .strip div.item:nth-child(3){border-left:none}
+    .strip div.item:nth-child(n+3){border-top:1px solid rgba(212,185,122,.18)}
+    .brand-name{font-size:1.1rem}
+    .about-card,.form-shell{padding:34px 24px}
+  }
+</style>
+</head>
+<body>
+
+<!-- Reusable logo: TNP monogram + LTD -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="goldGrad" gradientUnits="userSpaceOnUse" x1="10" y1="10" x2="105" y2="90">
+      <stop offset="0%" stop-color="#A8884A"/>
+      <stop offset="30%" stop-color="#EAD49E"/>
+      <stop offset="48%" stop-color="#FAEFCB"/>
+      <stop offset="65%" stop-color="#CBAB68"/>
+      <stop offset="85%" stop-color="#EEDBA8"/>
+      <stop offset="100%" stop-color="#B8975A"/>
+    </linearGradient>
+    <symbol id="tnp-logo" viewBox="0 0 120 100">
+      <g fill="none" stroke="url(#goldGrad)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M10 18 H72"/>
+        <path d="M40 18 V82"/>
+        <path d="M40 18 L72 82 V18"/>
+        <path d="M72 18 H84 a16 16 0 0 1 0 32 H72"/>
+      </g>
+      <text x="77" y="82" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.2" fill="url(#goldGrad)">LTD</text>
+    </symbol>
+  </defs>
+</svg>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="brand" aria-label="Tarness Property Ltd home">
+      <svg><use href="#tnp-logo"/></svg>
+      <span class="brand-name gold-text">TARNESS PROPERTY<small>Limited</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#process">How It Works</a>
+      <a href="#contact" class="btn btn-gold">Enquire</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Property Sourcing Specialists</div>
+        <h1>Below market value property, <span class="gold-text">sourced for investors.</span></h1>
+        <p class="lead">Tarness Property Ltd finds, checks and secures property deals below market value. You get clear figures and support from the first viewing through to completion.</p>
+        <div class="hero-ctas">
+          <a href="#contact" class="btn btn-gold">Request Deals</a>
+          <a href="#process" class="btn btn-outline">How It Works</a>
+        </div>
+      </div>
+      <div class="hero-logo">
+        <svg viewBox="0 0 120 100" role="img" aria-label="Tarness Property Ltd logo"><use href="#tnp-logo"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- STRIP -->
+  <div class="strip">
+    <div class="wrap">
+      <div class="item"><strong class="gold-text">BMV Deals</strong>Below Market Value</div>
+      <div class="item"><strong class="gold-text">Fully Vetted</strong>Due Diligence Done</div>
+      <div class="item"><strong class="gold-text">Clear Figures</strong>Full Deal Packs</div>
+      <div class="item"><strong class="gold-text">End to End</strong>Offer to Completion</div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap about-grid">
+      <div>
+        <div class="eyebrow" style="color:var(--plum)">About Us</div>
+        <h2>Finding the deals investors don't have time to find</h2>
+        <p>Tarness Property Ltd is a UK property sourcing company. We find properties that can be bought below their market value. Most come from motivated sellers, quick-sale situations and off-market opportunities.</p>
+        <p>Before we present a deal, we check it in full. That covers comparable sales, rental demand, refurbishment costs and the expected return. You then decide with the full picture in front of you.</p>
+        <p>We work with landlords, portfolio builders and first-time investors. We build long-term relationships based on honesty, clear numbers and deals that stack up.</p>
+      </div>
+      <div class="about-card">
+        <h3 class="gold-text">What you can expect</h3>
+        <ul>
+          <li>Properties sourced below market value</li>
+          <li>Independent comparables and valuation checks</li>
+          <li>Rental yield and return on investment calculations</li>
+          <li>Refurbishment cost estimates where needed</li>
+          <li>Introductions to trusted solicitors, brokers and trades</li>
+          <li>Support from agreed offer through to completion</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="services">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Our Services</div>
+        <h2>What we do</h2>
+        <p>Investment deals sourced to fit your strategy and budget.</p>
+      </div>
+      <div class="cards">
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></div>
+          <h3>Below Market Value Deals</h3>
+          <p>Residential property bought at a discount to market value, giving you equity from day one.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="1"/><path d="M3 9h18M8 4v16"/></svg></div>
+          <h3>Buy-to-Let &amp; HMO</h3>
+          <p>Rental properties chosen for strong yields and steady tenant demand in proven areas.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></div>
+          <h3>Refurbishment Projects</h3>
+          <p>Properties with value to add, priced with realistic works costs and after-works valuations.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div>
+          <h3>Off-Market Opportunities</h3>
+          <p>Deals that never reach the property portals. We find them through our network and direct to sellers.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></div>
+          <h3>Full Deal Packs</h3>
+          <p>Every deal comes with comparables, rental figures, costs and projected returns, ready for you and your lender.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></div>
+          <h3>Purchase Support</h3>
+          <p>We stay involved after your offer, working with your solicitor, broker and agent until completion.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" class="process">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">How It Works</div>
+        <h2>A simple, transparent process</h2>
+        <p>From your first conversation with us to collecting the keys.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="num gold-text">01</div>
+          <h3>Tell us your strategy</h3>
+          <p>We learn your budget, goals, preferred areas and property type.</p>
+        </div>
+        <div class="step">
+          <div class="num gold-text">02</div>
+          <h3>We source &amp; vet</h3>
+          <p>We find suitable below market value deals and check every number before you see them.</p>
+        </div>
+        <div class="step">
+          <div class="num gold-text">03</div>
+          <h3>Review the deal pack</h3>
+          <p>You get the full figures and choose whether to go ahead. There is no pressure to buy.</p>
+        </div>
+        <div class="step">
+          <div class="num gold-text">04</div>
+          <h3>Secure &amp; complete</h3>
+          <p>We support the purchase through to completion with your chosen professionals.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHO WE WORK WITH -->
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Who We Work With</div>
+        <h2>Built around investors</h2>
+      </div>
+      <div class="who-grid">
+        <div class="who"><h3>First-Time Investors</h3><p>Guidance and clear figures to help you buy your first investment property with confidence.</p></div>
+        <div class="who"><h3>Portfolio Landlords</h3><p>A steady flow of vetted deals to help you grow your portfolio.</p></div>
+        <div class="who"><h3>Busy Professionals</h3><p>Investors who want good returns without spending hours searching.</p></div>
+        <div class="who"><h3>Developers</h3><p>Refurbishment and value-add projects with realistic costs.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Contact Us</div>
+        <h2>Let's find your next deal</h2>
+        <p>Speak to Tara or Vanessa directly, or send an enquiry and we'll get back to you.</p>
+      </div>
+      <div class="contact-grid">
+        <div>
+          <div class="person">
+            <h3>Tara Maynard</h3>
+            <a href="mailto:tara.maynard@tarnesspropertyltd.co.uk">
+              <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+              tara.maynard@tarnesspropertyltd.co.uk
+            </a>
+            <a href="tel:+447810503558">
+              <svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+              07810 503558
+            </a>
+          </div>
+          <div class="person">
+            <h3>Vanessa O'Shea</h3>
+            <a href="mailto:vanessa.oshea@tarnesspropertyltd.co.uk">
+              <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+              vanessa.oshea@tarnesspropertyltd.co.uk
+            </a>
+            <a href="tel:+447871862652">
+              <svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+              07871 862652
+            </a>
+          </div>
+        </div>
+
+        <div class="form-shell">
+          <h3 class="gold-text">Send an Enquiry</h3>
+          <p>Tell us what you're looking for and we'll be in touch.</p>
+          <!-- ===== EXPOSUREBOOST ENQUIRY FORM =====
+               Paste the ExposureBoost form embed code (iframe or script) INSIDE the div below,
+               replacing nothing else. The dashed placeholder disappears automatically once
+               the div has content. -->
+          <div id="exposureboost-form"></div>
+          <!-- ===== END EXPOSUREBOOST FORM ===== -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a href="#top" class="brand" style="margin-bottom:16px">
+          <svg style="width:58px;height:48px"><use href="#tnp-logo"/></svg>
+          <span class="brand-name gold-text">TARNESS PROPERTY<small>Limited</small></span>
+        </a>
+        <p style="max-width:340px;margin-top:14px">Below market value property sourcing for UK investors.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:tara.maynard@tarnesspropertyltd.co.uk">Tara Maynard</a> · <a href="tel:+447810503558">07810 503558</a></li>
+          <li><a href="mailto:vanessa.oshea@tarnesspropertyltd.co.uk">Vanessa O'Shea</a> · <a href="tel:+447871862652">07871 862652</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#process">How It Works</a></li>
+          <li><a href="#contact">Enquire</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <span>&copy; <span id="yr">2026</span> Tarness Property Ltd. All rights reserved.</span>
+      <!-- TODO before going live — fill in and uncomment:
+      <span>Registered in England &amp; Wales · Company No. XXXXXXXX · Registered office: ADDRESS</span>
+      <span>Member of [The Property Ombudsman / Property Redress Scheme], membership no. XXXXX · ICO registration no. XXXXXXXX</span>
+      -->
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+</body>
+</html>
